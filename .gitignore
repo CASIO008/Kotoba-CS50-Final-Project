@@ -4,3 +4,8 @@ __pycache__/
 *.log
 .DS_Store
 Thumbs.db
+
+# Dependencies and virtual environments (ignored by submit50 as well)
+node_modules/
+venv/
+.venv/
